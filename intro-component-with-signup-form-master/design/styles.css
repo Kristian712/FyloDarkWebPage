@@ -1,0 +1,12 @@
+:root {
+--Red_400 hsl(0, 100%, 74%)
+--Green_400 hsl(154, 59%, 51%)
+--Purple_700 hsl(248, 32%, 49%)
+--Gray_900 hsl(249, 10%, 26%)
+--Purple_350 hsl(246, 25%, 77%)
+}
+
+.background {
+    background-color: var(--Red_400);
+    background-image:
+}
