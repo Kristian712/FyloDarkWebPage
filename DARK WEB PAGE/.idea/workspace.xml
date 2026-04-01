@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f3f202d7-8758-4512-bbad-cfdbef1ef665" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/bg-curvy-desktop.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/bg-curvy-mobile.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/bg-quotes.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/favicon-32x32.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/icon-access-anywhere.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/icon-any-file.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/icon-arrow.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/icon-collaboration.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/icon-email.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/icon-location.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/icon-phone.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/icon-security.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/illustration-intro.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/illustration-stay-productive.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/profile-1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/profile-2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/profile-3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/styles.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../FyloDarkWebPage" beforeDir="false" afterPath="$PROJECT_DIR$/../FyloDarkWebPage" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../SinglePriceComponent10" beforeDir="false" afterPath="$PROJECT_DIR$/../SinglePriceComponent10" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../absolutive relative positioning" beforeDir="false" afterPath="$PROJECT_DIR$/../absolutive relative positioning" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Kristian712&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Kristian712/SingleP10Responsive.git&quot;,
+    &quot;accountId&quot;: &quot;6ccda337-85c5-441e-af70-43789f8c823c&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3Bkoa2KbPEQezw5eMt01W3tYTlq" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/kristian.janku/Desktop/FyloDarkWebPage",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-7c0b70fcd90d-JavaScript-WS-242.21829.149" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f3f202d7-8758-4512-bbad-cfdbef1ef665" name="Changes" comment="" />
+      <created>1775042488211</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775042488211</updated>
+      <workItem from="1775042489221" duration="45000" />
+      <workItem from="1775042550792" duration="11000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
